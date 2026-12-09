@@ -4,6 +4,7 @@ Hva skjedde?
 * oppretter class for gjøremål(todo).
 * lager en TodoController.
 * Lager en tjeneste som lagrer en liste med gjøremål mellom kjøring, in memory lagring kommer senere. 
+* Opprettet GET funksjon, her har jeg gjort ting jeg ikke fult forstår men som er nødvendig for at vi skal få den funksjonaliteten vi er ute etter. CRUD basiclly 
 
 
 ## Så hva? (Analyse og tolkning)
