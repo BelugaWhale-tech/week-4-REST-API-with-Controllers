@@ -1,3 +1,5 @@
+using System.Security.Cryptography.X509Certificates;
+using Microsoft.AspNetCore.SignalR;
 using TodoApi;
 public class TodoService
 {
@@ -12,7 +14,11 @@ public class TodoService
             IsCompleted = false, 
             CreatedAt = DateTime.Now
         });
-        
     }
-    
+    public void GetTodos()
+    {
+        List<Todo> getTodos = TodoService;
+        
+        return;
+    }
 }
