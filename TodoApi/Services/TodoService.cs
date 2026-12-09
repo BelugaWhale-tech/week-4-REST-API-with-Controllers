@@ -17,13 +17,22 @@ public class TodoService
         });
         
     }  
-    public List<Todo> GetTodos() //metode for å returnere todos listen?
+    public List<Todo> GetTodos() //metode for å returnere todos objekter?
     {
         return todos; 
     }
 
     public Todo AddTodo(CreateTodoRequest createTodoRequest)
     {
-        private string Todo = "";
+        Todo todo = new Todo
+        {
+            Title = createTodoRequest.Title,
+            Description = createTodoRequest.Description,
+            IsCompleted = false,
+            CreatedAt = DateTime.Now,
+            Id = todos.Count+ 1,
+            
+        };
+        return todo;
     }
 }
