@@ -13,12 +13,13 @@ public class TodoService
             Description = "Beskrivelse av gjøremål",
             IsCompleted = false, 
             CreatedAt = DateTime.Now
+
+            
         });
-    }
-    public void GetTodos()
-    {
-        List<Todo> getTodos = TodoService;
         
-        return;
+    }  
+    public List<Todo> GetTodos() //metode for å returnere todos listen?
+    {
+        return todos; 
     }
 }
