@@ -33,6 +33,7 @@ public class TodoService
             Id = todos.Count+ 1,
             
         };
+        todos.Add(todo);
         return todo;
     }
 }
