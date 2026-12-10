@@ -9,3 +9,8 @@ GET {{TodoApi_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+POST {{TodoApi_HostAddress}}/api/todo
+Accept: application/json
+Content- Type: application/json
+

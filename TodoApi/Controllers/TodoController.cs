@@ -1,6 +1,7 @@
 using TodoApi;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.SignalR;
+using Microsoft.AspNetCore.Http.HttpResults;
 
 namespace TodoApi.Controllers;
 
@@ -17,5 +18,11 @@ public class TodoController : ControllerBase
     public TodoController(TodoService todoService)
     {
         _todoService = todoService;
+    }
+    [HttpPost]
+    public ActionResult<Todo> AddTodo(CreateTodoRequest createTodoRequest)
+    {
+        var newTodo = _todoService.AddTodo(createTodoRequest);
+        return newTodo;
     }
 }
