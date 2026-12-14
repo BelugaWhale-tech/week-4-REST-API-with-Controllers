@@ -10,7 +10,7 @@ Hva skjedde?
 ## Så hva? (Analyse og tolkning)
 Tanker, vurdering og faglig kobling.
 
-dette er ett komplisert prosjekt 
+
 
 ## Nå hva? (læring og veien videre)
 Hva har jeg lært, hva ville jeg gjort annerledes?
