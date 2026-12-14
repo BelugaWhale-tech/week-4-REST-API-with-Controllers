@@ -5,14 +5,17 @@ Accept: application/json
 
 ###
 
-GET {{TodoApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
-
 POST {{TodoApi_HostAddress}}/api/todo
 Accept: application/json
 Content-Type: application/json
 
 {"Title": "Dette er en test tittel. ", "Description": "Her har jeg lagt en testbeskrivelse, for testens skyld.Brukere skal ha mulighet til å opprette todos selv. "}
+
+###
+
+GET {{TodoApi_HostAddress}}/api/todo/0
+
+###
+
+GET {{TodoApi_HostAddress}}/api/todo
 
