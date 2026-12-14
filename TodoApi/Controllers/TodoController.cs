@@ -25,4 +25,10 @@ public class TodoController : ControllerBase
         var newTodo = _todoService.AddTodo(createTodoRequest);
         return newTodo;
     }
+    [HttpGet("{todoId}")]
+    public ActionResult<Todo> GetTodoByID(int todoId)
+    {
+        var foundTodoId = _todoService.GetTodoById(todoId);
+        return foundTodoId;
+    }
 }

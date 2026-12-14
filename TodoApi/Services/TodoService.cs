@@ -36,4 +36,18 @@ public class TodoService
         todos.Add(todo);
         return todo;
     }
+
+    public Todo? GetTodoById(int todoID)
+    {
+        foreach(Todo getId in todos)
+        {
+            if(getId.Id == todoID)
+            {
+                return getId;
+            }
+        }
+
+        return null;
+    }
+
 }
