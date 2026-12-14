@@ -36,7 +36,7 @@ public class TodoService
         return Task.FromResult(todos); 
     }
 
-    public Todo AddTodo(CreateTodoRequest createTodoRequest)
+    public Task<Todo> AddTodo(CreateTodoRequest createTodoRequest)
     {
         Todo todo = new Todo
         {
@@ -48,7 +48,7 @@ public class TodoService
             
         };
         todos.Add(todo);
-        return todo;
+        return Task.FromResult(todo);
     }
 
     public Task<Todo?> GetTodoById(int todoID)

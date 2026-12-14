@@ -21,9 +21,9 @@ public class TodoController : ControllerBase
         _todoService = todoService;
     }
     [HttpPost]
-    public ActionResult<Todo> AddTodo(CreateTodoRequest createTodoRequest)
+    public async Task<ActionResult<Todo>> AddTodo(CreateTodoRequest createTodoRequest)
     {
-        var newTodo = _todoService.AddTodo(createTodoRequest);
+        var newTodo = await _todoService.AddTodo(createTodoRequest);
         return CreatedAtAction (nameof(GetTodoByID), new{todoId = newTodo.Id}, newTodo);
     }
     [HttpGet("{todoId}")]
