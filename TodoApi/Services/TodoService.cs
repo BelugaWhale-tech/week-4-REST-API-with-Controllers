@@ -51,13 +51,13 @@ public class TodoService
         return todo;
     }
 
-    public Todo? GetTodoById(int todoID)
+    public Task<Todo?> GetTodoById(int todoID)
     {
         foreach(Todo getId in todos)
         {
             if(getId.Id == todoID)
             {
-                return getId;
+                return Task.FromResult(getId);
             }
         }
 

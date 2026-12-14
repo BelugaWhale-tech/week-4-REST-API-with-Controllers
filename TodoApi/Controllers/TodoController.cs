@@ -10,10 +10,10 @@ namespace TodoApi.Controllers;
 public class TodoController : ControllerBase
 {
     [HttpGet]
-    public  ActionResult<IEnumerable<Todo>> GetTodos()
+    public  async Task<ActionResult<IEnumerable<Todo>>> GetTodos()
     {
-        return Ok(_todoService.GetTodos()); //retur setning, forrige setning returnerte bare en tom array/liste, denne henter Todo listen som vi opprettet og skal legge til flere Todos inni
-        
+        var todoListAsync =await (_todoService.GetTodos()); //retur setning, forrige setning returnerte bare en tom array/liste, denne henter Todo listen som vi opprettet og skal legge til flere Todos inni
+        return Ok(todoListAsync);
     }
     private readonly TodoService _todoService;
     public TodoController(TodoService todoService)
@@ -27,9 +27,9 @@ public class TodoController : ControllerBase
         return CreatedAtAction (nameof(GetTodoByID), new{todoId = newTodo.Id}, newTodo);
     }
     [HttpGet("{todoId}")]
-    public ActionResult<Todo> GetTodoByID(int todoId)
+    public async Task<ActionResult<Todo>> GetTodoByID(int todoId)
     {
-        var foundTodoId = _todoService.GetTodoById(todoId);
+        var foundTodoId = await (_todoService.GetTodoById(todoId));
         if( foundTodoId == null)
         {
             return NotFound();
