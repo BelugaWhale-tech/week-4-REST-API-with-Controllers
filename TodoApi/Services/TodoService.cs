@@ -12,14 +12,28 @@ public class TodoService
             Description = "Beskrivelse av gjøremål",
             IsCompleted = false, 
             CreatedAt = DateTime.Now
-
-            
+        });
+        todos.Add(new Todo
+        {
+            Id = 2,
+            Title = "TestPost 2",
+            Description = "Beskrivelse av gjøremål 2",
+            IsCompleted = false,
+            CreatedAt = DateTime.Now
+        });
+        todos.Add(new Todo
+        {
+            Id = 3,
+            Title = "testPost 3 ",
+            Description = "Beskrivelse av gjøremål 3",
+            IsCompleted = false,
+            CreatedAt = DateTime.Now
         });
         
     }  
-    public List<Todo> GetTodos() //metode for å returnere todos objekter?
+    public Task<List<Todo>> GetTodos() //metode for å returnere todos objekter?
     {
-        return todos; 
+        return Task.FromResult(todos); 
     }
 
     public Todo AddTodo(CreateTodoRequest createTodoRequest)

@@ -13,6 +13,7 @@ public class TodoController : ControllerBase
     public  ActionResult<IEnumerable<Todo>> GetTodos()
     {
         return Ok(_todoService.GetTodos()); //retur setning, forrige setning returnerte bare en tom array/liste, denne henter Todo listen som vi opprettet og skal legge til flere Todos inni
+        
     }
     private readonly TodoService _todoService;
     public TodoController(TodoService todoService)
