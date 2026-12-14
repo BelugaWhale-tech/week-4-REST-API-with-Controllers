@@ -20,9 +20,9 @@ dette vil skrive ut todo nr 2 i terminalen.
 
 ### Statuskoder
 
-GET/api/todo --> 200 ok når lista returneres
+GET /api/todo --> 200 ok når lista returneres
 
-GET/api/todo/{todoId} 200 ok når oppgaven finnes, eller 404 not found når id ikke finnes. Id settes ikke av bruker men tilegnes ved opprettelse av todo.
+GET /api/todo/{todoId} 200 ok når oppgaven finnes, eller 404 not found når id ikke finnes. Id settes ikke av bruker men tilegnes ved opprettelse av todo.
 
 POST /api/todo --> 201 Created når oppgavens opprettes. responsen innholder oppgaven og en location
 
